@@ -1,0 +1,10 @@
+title: New Factory Game / MrDrProfessor Games
+description: Development blog for my new factory game
+theme: minima
+
+# Clean URLs for your posts (e.g., yourstudio.github.io/devlog-01-starting-out/)
+permalink: /:title/
+
+# Optional: Add social links later without exposing your personal GitHub
+header_pages:
+  - about.md
