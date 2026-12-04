@@ -1,6 +1,12 @@
 title: New Factory Game / MrDrProfessor Games
 description: Development blog for my new factory game
-theme: minima
+theme: jekyll/minima
+
+plugins:
+  - jekyll-remote-theme
+
+minima:
+  skin: dark # or 'auto' to match visitor's system light/dark
 
 # Clean URLs for your posts (e.g., yourstudio.github.io/devlog-01-starting-out/)
 permalink: /:title/
