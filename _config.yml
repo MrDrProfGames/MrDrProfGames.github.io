@@ -14,3 +14,6 @@ permalink: /:title/
 # Optional: Add social links later without exposing your personal GitHub
 header_pages:
   - about.md
+
+exclude:
+  - CLAUDE.md
