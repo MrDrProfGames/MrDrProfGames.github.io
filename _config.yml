@@ -1,6 +1,6 @@
 title: New Factory Game / MrDrProfessor Games
 description: Development blog for my new factory game
-theme: jekyll/minima
+remote_theme: jekyll/minima
 
 plugins:
   - jekyll-remote-theme
