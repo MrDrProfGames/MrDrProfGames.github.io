@@ -52,11 +52,14 @@ it and frees up its ingredients.
 ![Hand crafting with the crafting queue](/assets/images/devlog-04/laptop_02-crafting-screen.gif)
 
 ### What We Learned / Design Note
-The crafting queue was more interesting to design than I expected. The question was: when you queue up
-five crafts, when do the ingredients leave your inventory? If they leave right away, you lose track of
-them. If they stay until the craft starts, you could spend them on something else and the queue would
-get stuck. We went with reserving them: the ingredients stay in your inventory, shown dimmed with a gear
-icon, but nothing else can use them. Cancel the craft and they're simply yours again.
+The crafting queue was more interesting to design than I expected. The question I came to was: when you queue up
+something to craft, when do the ingredients leave your inventory? If they leave your inventory as soon as you queue
+the craft, you lose track of them. I'm sure if that was the case, some players would also abuse that to gain extra
+inventory space. On the other hand, if they stay in your inventory until the craft finishes, you could spend them
+on something else and then the crafting queue would get stuck. Our solution was to reserve the ingredients for
+everything in your crafting queue. The ingredients stay in your inventory, shown dimmed with a gear icon, but nothing else
+can use them while they're reserved. If you cancel the craft, the reservation is canceled and you can use those
+materials for other things.
 
 ### Up Next
 * Buildings as items: placing a building uses up one you've crafted
